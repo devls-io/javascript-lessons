@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Despesas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gerenciador de Despesas</h1>
+        
+        <form id="expense-form">
+            <input type="text" id="description" placeholder="Descrição" required>
+            <input type="number" id="amount" placeholder="Valor (R$)" required>
+            <select id="category" required>
+                <option value="" disabled selected>Escolha uma categoria...</option>
+                <option value="Contas básicas">Contas básicas</option>
+                <option value="Alimentação">Alimentação</option>
+                <option value="Transporte">Transporte</option>
+                <option value="Lazer">Lazer</option>
+                <option value="Saúde">Saúde</option>
+                <option value="Outros">Outros</option>
+            </select>
+            <button type="submit" id="submit">Adicionar</button>
+        </form>
+        
+        <h2>Despesas</h2>
+        <ul id="expense-list"></ul>
+        
+        <button id="clear-all">Limpar Tudo</button>
+        
+        <h2>Resumo</h2>
+        <canvas id="expense-chart"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>

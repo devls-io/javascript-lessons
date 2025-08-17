@@ -1,0 +1,13 @@
+{
+    "masculinos": [
+      { "nome": "Leonardo", "idade": 22 },
+      { "nome": "Carlos", "idade": 39 },
+      { "nome": "Pedro", "idade": 28 }
+    ],
+    "femininos": [
+      { "nome": "Maria", "idade": 25 },
+      { "nome": "Ana", "idade": 30 },
+      { "nome": "Fernanda", "idade": 27 }
+    ]
+  }
+  

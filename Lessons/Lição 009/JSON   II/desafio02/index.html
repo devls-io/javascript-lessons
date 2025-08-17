@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Conversor de Moedas com API</h1>
+
+    <form id="form">
+        <input type="number"  id="inputNumber" step="any" placeholder="Digite um valor númerico">
+
+        <select  id="selectOrigin">
+            <option value="BRL">BRL (Reais Brasileiros)</option>
+            <option value="EUR">EUR (Euros)</option>
+            <option value="USD">USD (Dólares Americanos)</option>
+            <option value="ARS">ARS (Peso Argentino)</option>
+            <option value="GBP">GBP (Libra Esterlina)</option>
+        </select>
+
+        <select id="selectDestiny">
+            <option value="USD">USD (Dólares Americanos)</option>
+            <option value="ARS">ARS (Peso Argentino)</option>
+            <option value="GBP">GBP (Libra Esterlina)</option>
+            <option value="BRL">BRL (Reais Brasileiros)</option>
+            <option value="EUR">EUR (Euros)</option>
+        </select>
+
+        <button type="submit">Converter</button>
+    </form>
+
+    <p style="display: none;" id="Result"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>

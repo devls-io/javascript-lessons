@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Piadas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Gerador de Piadas</h1>
+
+    <section id="forms">
+        
+        <form id="jokeForm">
+            <input type="text" id="searchInput" placeholder="Digite um tema (ex: dog)">
+            <button type="submit">Buscar Piada</button>
+        </form>
+        
+        <p id="piada"></p>
+        
+        <button id="traduzirPiada" style="display: none;">Traduzir</button>
+        <p id="piadaTraduzida"></p>
+    </section>
+
+    <section id="sugestions">
+        <button id="toggleSuggestions">Ver temas sugeridos</button>
+        <ul id="suggestionsList">
+            <li>Food 🍔</li>
+            <li>Cat 🐱</li>
+            <li>Dog 🐶</li>
+            <li>School 📚</li>
+            <li>Computer 💻</li>
+        </ul>
+    </section>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

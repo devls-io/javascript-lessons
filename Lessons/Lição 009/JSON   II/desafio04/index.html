@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Clima Agora</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 2rem;
+      background: #f0f4f8;
+      text-align: center;
+    }
+    select, button {
+      padding: 0.5rem;
+      font-size: 1rem;
+    }
+    #resultado {
+      margin-top: 2rem;
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+      display: inline-block;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    img {
+      width: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Previsão do Tempo</h1>
+
+  <form id="form-clima">
+    <label for="cidade">Escolha a cidade:</label>
+    <select id="cidade">
+      <option value="São Paulo">São Paulo</option>
+      <option value="Rio de Janeiro">Rio de Janeiro</option>
+      <option value="Belo Horizonte">Belo Horizonte</option>
+      <option value="Curitiba">Curitiba</option>
+      <option value="Salvador">Salvador</option>
+    </select>
+    <button type="submit">Ver Clima</button>
+  </form>
+
+  <div style="display: none;" id="resultado">
+
+
+
+
+    
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

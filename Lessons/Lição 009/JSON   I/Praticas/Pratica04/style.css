@@ -1,0 +1,39 @@
+*{
+    border: 0px;
+    margin: 0px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    text-align: center;
+    margin-top: 20px;
+}
+
+button{
+    padding: 10px;
+    font-size: 20px;
+    margin:  0 auto;
+    display: block;
+    background-color: azure;
+    border: 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+main{
+    padding: 30px;
+    margin: 10px;
+    background-color: #F9F9F9;
+    line-height: 1.5em;
+    
+}
+
+.darkMode{
+    background-color: #333;
+    color: white;
+}
+
+.darkMode main{
+    background-color: #666;
+
+}

@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/* Estilo para o header */
+.site-header {
+    background-color: #333; /* Cor de fundo */
+    color: white; /* Cor do texto */
+    padding: 10px; /* Espaçamento interno */
+    height: 100px;
+    text-align: center; /* Alinhamento centralizado */
+
+    
+  }
+
+.site-header ul{
+    margin-top: 20px;
+    display: flex;
+    list-style-type: none;
+    justify-content: space-evenly;
+   
+}
+
+.site-header ul li a {
+    color: white;
+}
+
+
+main{
+    text-align: center;
+    padding: 30px;
+}
+
+main p {
+    margin-top: 20px;
+    text-align: justify;
+    line-height: 1.5em;
+}
+
+  /* Estilo para o footer */
+  .site-footer {
+    background-color: #333; /* Cor de fundo */
+    color: white; /* Cor do texto */
+    padding: 20px; /* Espaçamento interno */
+    text-align: center; /* Alinhamento centralizado */
+    position: fixed;
+    bottom: 0;
+    width: 100%; /* Garantir que o footer ocupe toda a largura da tela */
+  }
+  

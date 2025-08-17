@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    
+}
+
+body {
+    
+
+
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+
+h1 {
+    font-size: 36px;
+    text-align: center;
+    font-weight: bold;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #0077b6, #00b894);
+    
+    /* Compatibilidade com WebKit */
+    -webkit-background-clip: text;
+    background-clip: text;
+    
+    -webkit-text-fill-color: transparent;
+
+    
+    text-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    margin-bottom: 10px;
+}
+
+
+
+#calculadora {
+    border: 2px solid #0077b6; /* Azul escuro */
+    width: 400px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    background-color: #e3f2fd; 
+    padding: 10px;
+    gap: 10px;
+    margin: 0px auto;
+    border-radius: 10px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+#display {
+    background-color: #0f4c75; /* Azul escuro */
+    padding: 15px;
+    width: 100%;
+    text-align: end;
+    font-size: 28px;
+    color: white;
+    font-weight: bold;
+    border: 2px solid #00b4d8; /* Azul mais claro */
+    border-radius: 10px;
+}
+
+div.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+div.primary {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+div.numbers {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: space-between;
+    width: 75%;
+}
+
+div.numbers button {
+    flex: 1 1 calc(30% - 5px);
+    height: 50px;
+    font-size: 20px;
+    background-color: #00b4d8; /* Azul claro */
+    color: white;
+    border: 2px solid #0077b6;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+div.numbers button:hover {
+    background-color: #0077b6;
+}
+
+div.operators {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 20%;
+}
+
+div.operators button {
+    flex: 1;
+    height: 50px;
+    font-size: 20px;
+    background-color: #1b9c85; /* Verde */
+    color: white;
+    border: 2px solid #00876c;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+div.operators button:hover {
+    background-color: #00876c;
+}
+
+div.special {
+    display: flex;
+    justify-content: stretch;
+    gap: 10px;
+}
+
+div.special button {
+    height: 50px;
+    font-size: 20px;
+    background-color: #f89374; 
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+div.special button:hover {
+    background-color: #d84315;
+}
+
+#clear {
+    flex-grow: 1;
+}
+
+#backspace {
+    width: calc(75% - 5px);
+}

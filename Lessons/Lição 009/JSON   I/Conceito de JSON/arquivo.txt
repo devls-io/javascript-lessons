@@ -1,0 +1,24 @@
+JSON (JavaScript Object Notation) é um formato de dados leve e fácil de ler/escrever, usado para armazenar e trocar informações entre sistemas.
+
+
+🎯 Para que serve JSON?
+JSON é usado para:
+✅ Trocar dados entre o front-end (site) e o back-end (servidor).
+✅ Consumir APIs (serviços online que fornecem informações, como previsão do tempo, notícias, etc.).
+✅ Armazenar dados localmente no navegador (localStorage e sessionStorage).
+✅ Trabalhar com banco de dados NoSQL (como MongoDB).
+
+
+
+💡 Por que JSON é tão importante?
+📌 Padrão universal → Funciona com quase todas as linguagens de programação.
+📌 Leve e rápido → Arquivos JSON são menores e mais eficientes que XML.
+📌 Fácil de ler e escrever → A sintaxe é simples e intuitiva.
+
+
+🌐 Como JSON é usado no front-end?
+1️⃣ Carregar dados de um arquivo JSON para exibir informações na página.
+2️⃣ Consumir APIs para buscar dados externos e exibi-los no site.
+3️⃣ Armazenar informações do usuário no navegador.
+
+No JavaScript, JSON pode ser facilmente convertido em objeto e vice-versa, permitindo que você trabalhe com os dados no seu código.

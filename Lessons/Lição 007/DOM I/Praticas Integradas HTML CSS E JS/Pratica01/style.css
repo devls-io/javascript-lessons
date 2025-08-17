@@ -1,0 +1,12 @@
+/* CSS BASE */
+
+body{
+    background-color: #333;
+}
+
+button{
+    width: 200px;
+    padding: 10px;
+    border-radius: 20px;
+}
+

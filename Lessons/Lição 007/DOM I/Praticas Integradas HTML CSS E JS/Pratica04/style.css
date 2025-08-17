@@ -1,0 +1,11 @@
+/* CSS BASE */
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: lightgray;
+    transition: background-color 0.5s;
+}
+.azul {
+    background-color: blue;
+}

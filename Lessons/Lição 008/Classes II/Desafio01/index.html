@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio Classes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Controle de Estoque</h2>
+
+    <button id="ordenar">Ordenar por Nome</button>
+    
+    <form id="formProduto">
+        <input type="text" id="produto" placeholder="Produto" required>
+
+        <input type="number" id="quantidade" placeholder="Quantidade" required min="0">
+
+        <input type="number" id="preco" placeholder="Preço" required step="0.01" min="0">
+
+        <button id="botao" type="submit">Adicionar</button>
+    </form>
+    
+    <h3>Estoque Atual</h3>
+    <ul id="listaEstoque"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>

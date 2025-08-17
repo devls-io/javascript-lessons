@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API WEATHER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Previsão do Tempo</h1>
+
+  <form id="form-clima">
+    <label for="cidade">Escolha a cidade:</label>
+    <select id="cidade">
+      <option value="São Paulo">São Paulo</option>
+      <option value="Rio de Janeiro">Rio de Janeiro</option>
+      <option value="Belo Horizonte">Belo Horizonte</option>
+      <option value="Curitiba">Curitiba</option>
+      <option value="Salvador">Salvador</option>
+    </select>
+    <button type="submit">Ver Clima</button>
+  </form>
+
+  <hr>
+  <h2 id="city-name"></h2>
+  <div id="containerCards"></div>
+
+  
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+
+body{
+    background-color: #666;
+}
+
+h1{
+    text-align: center;
+    color: white;
+    margin-bottom: 100px;
+}
+
+.box{
+    margin: 10px;
+    padding: 20px;
+    border: 3px solid aliceblue;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 30px;
+    
+}
+
+ul{
+    background-color: rgb(144, 175, 165);
+    list-style-type: none;
+    display: flex;
+    flex-flow: column wrap;
+    gap: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    height: 300px;
+}
+
+li{
+    display: flex;
+    color: white;
+    width: 100%;
+    gap: 10px;
+}
+
+.tarefa-texto {
+    flex: 1;  /* Faz com que o texto ocupe o máximo possível, empurrando os botões */
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis;
+}
+
+
+.concluida {
+    background-color: #c8e6c9; /* Cor de fundo verde claro */
+    text-decoration: line-through; /* Risca o texto */
+    color: #388e3c; /* Cor do texto verde */
+}
+
+
+
+.concluida-btn , .remover-btn{
+    border: none;
+    width: 40px;
+    height: 20px;
+    color: white;
+
+}
+
+.concluida-btn{
+    background-color: green;
+    
+}
+
+.remover-btn{
+    background-color: red;
+}

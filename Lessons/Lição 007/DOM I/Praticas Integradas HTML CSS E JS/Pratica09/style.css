@@ -1,0 +1,26 @@
+/* CSS BASE */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+.task-list {
+    list-style-type: none;
+    padding: 0;
+}
+.task {
+    padding: 10px;
+    margin: 5px 0;
+    background-color: #f4f4f4;
+    border: 1px solid #ddd;
+}
+.delete-btn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+}
+input[type="text"] {
+    padding: 5px;
+}

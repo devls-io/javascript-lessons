@@ -1,0 +1,7 @@
+| Método        | Retorno                   | Usa função de callback? | Descrição breve                                              |
+| ------------- | ------------------------- | ----------------------- | ------------------------------------------------------------ |
+| `includes()`  | `true` ou `false`         | ❌ Não                   | Verifica se um valor **exato** existe no array               |
+| `some()`      | `true` ou `false`         | ✅ Sim                   | Verifica se **algum elemento** satisfaz uma condição         |
+| `indexOf()`   | `index` ou `-1`           | ❌ Não                   | Retorna o índice de um valor exato (ou -1 se não existir)    |
+| `findIndex()` | `index` ou `-1`           | ✅ Sim                   | Retorna o índice do **primeiro elemento** que passa no teste |
+| `find()`      | O elemento ou `undefined` | ✅ Sim                   | Retorna o **primeiro valor** que satisfaz a condição         |

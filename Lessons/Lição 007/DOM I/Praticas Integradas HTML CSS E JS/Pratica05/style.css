@@ -1,0 +1,28 @@
+/* CSS BASE */
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+}
+.circulo {
+    width: 120px;
+    height: 120px;
+    background-color: rgb(100, 100, 255);
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+#copyBtn {
+    padding: 10px 20px;
+    cursor: pointer;
+}

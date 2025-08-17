@@ -1,0 +1,17 @@
+[
+    {
+        "nome": "Carlos Silva",
+        "idade": 30,
+        "cargo": "Desenvolvedor Front-end"
+    },
+    {
+        "nome": "Ana Souza",
+        "idade": 25,
+        "cargo": "Designer UX/UI"
+    },
+    {
+        "nome": "Roberto Lima",
+        "idade": 40,
+        "cargo": "Gerente de Projetos"
+    }
+]

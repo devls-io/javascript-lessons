@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio DOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1> Loja Virtual</h1>
+
+      <!-- Área onde os produtos serão listados -->
+      <div id="produtosContainer"></div>
+
+
+      
+      <!-- Botão para visualizar a lista de compras -->
+      <button id="visualizarLista">Visualizar Lista 🧾</button>
+  
+      <!-- Área onde os itens do carrinho serão exibidos -->
+      <div id="carrinhoContainer">
+          <h2>Lista de Compras</h2>
+          <ul id="listaItens"></ul>
+          <p id="totalCompra">Total: R$ 0,00</p>
+      </div>
+
+      <div id="modal" class="modal">
+        <div class="modal-content">
+            <p id="modal-message">Item adicionado ao carrinho</p>
+            <button id="fecharModal" class="btn-fechar">Fechar</button>
+        </div>
+      </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

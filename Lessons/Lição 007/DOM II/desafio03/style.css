@@ -1,0 +1,142 @@
+/* Título */
+h1 {
+    font-size: 36px;  
+    color: #1e7e34; 
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase; 
+    letter-spacing: 2px; 
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2); 
+    margin-bottom: 20px;
+   
+}
+
+h1:hover {
+    color: #28a745;
+    
+}
+
+
+body {
+    background: linear-gradient(135deg, #f3f4f6, #dfe4ea); 
+    padding: 0;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+
+/* Estilizando o formulário */
+#formTelefone {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilizando os campos do formulário */
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* Estilizando o botão */
+button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+/* Mensagem de sucesso ou erro */
+#mensagem {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Lista de contatos */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    background-color: #f0f0f0;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 2;
+}
+
+/* Estilizando o texto de remover */
+.spanTexto {
+    color: #333;
+    font-size: 14px;
+    font-size: 16px;
+    text-align: left;
+    padding-right: 10px; 
+}
+
+.removerContato {
+    color: #dc3545;
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.removerContato:hover {
+    color: #c82333;
+}
+
+
+#mensagem {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 18px; /* Aumentando o tamanho da fonte */
+    padding: 15px;
+    border-radius: 5px;
+    letter-spacing: 1px; /* Aumentando o espaçamento entre as letras */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); /* Adicionando sombra para dar destaque */
+    transition: opacity 0.3s ease-in-out; /* Transição suave para a opacidade */
+}
+
+/* Mensagem de sucesso */
+#mensagem.sucesso {
+    color: #28a745; /* Cor verde mais vibrante */
+    background-color: #d4edda;
+}
+
+/* Mensagem de erro */
+#mensagem.erro {
+    color: #dc3545; /* Cor vermelha mais intensa */
+    background-color: #f8d7da;
+}

@@ -1,0 +1,10 @@
+#mensagem {
+    margin-top: 5px;
+    font-size: 14px;
+}
+.erro {
+    color: red;
+}
+.sucesso {
+    color: green;
+}

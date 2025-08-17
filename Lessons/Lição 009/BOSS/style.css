@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Fira Code", monospace;
+}
+
+body {
+    background-color: #f4f4f4; 
+   
+}
+
+    
+
+
+h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #3498db; 
+    text-align: center;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.24);
+    letter-spacing: 1px;
+    line-height: 1.2;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+
+h2{
+ text-align: center;
+ margin: 20px;
+ color: #3498db; 
+}
+
+form{
+
+    padding: 20px;
+    text-align: center;
+    background-color: #f4f4f9; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    width: 100%;
+    max-width: 500px; 
+    margin: 20px auto; 
+   
+}
+
+
+
+form select{
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #3498db; /* Borda azul */
+    background-color: #fff;
+    color: #333;
+    font-size: 16px;
+    outline: none;
+    cursor: pointer;
+   
+}
+
+
+
+form button {
+    padding: 12px;
+    display: block;
+    margin: 15px auto;
+    background-color: #3498db;
+    color: #fff;
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    width: 200px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Transições suaves */
+}
+
+form button:hover {
+    background-color: #2980b9; /* Azul mais forte no hover */
+    border-color: #2980b9; /* Bordas ficam mais fortes também */
+    transform: translateY(-1px); /* Eleva o botão */
+}
+
+form button:active {
+    transform: translateY(1px); /* Efeito de pressionamento */
+}
+
+#containerCards{
+
+padding: 5px;
+display: flex;
+flex-flow: row wrap;
+justify-content: space-around;
+gap: 15px;
+
+}
+
+
+
+.cards {
+    border: 2px solid #bdc3c7;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 0 1 calc(33.33% - 20px);
+    box-sizing: border-box;
+    text-align: center;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 15px;
+    box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.3), 0px 0px 15px rgba(52, 152, 219, 0.7);
+    opacity: 0; /* Inicialmente invisível */
+    transform: translateY(20px); /* Começa um pouco abaixo */
+    transition: opacity 1s ease-out, transform 1s ease-out; /* Transições suaves */
+}
+
+.cards.fade-in {
+    opacity: 1; /* Faz o card se tornar visível */
+    transform: translateY(0);
+}
+
+.cards:hover {
+    transform: translateY(-2px); /* Leve efeito de elevação */
+}
+
+.cards p {
+    color: #34495e; /* Cor de texto mais escura para boa leitura */
+    font-size: 14px;
+}
+
+.cards img {
+    width: 50px;
+    height: 50px;
+    margin: auto;
+}
+
+@media(max-width: 768px){
+    #containerCards{
+        flex-flow: column wrap;
+        align-items: center;
+    }
+
+    .cards{
+        width: 85%;
+    }
+}

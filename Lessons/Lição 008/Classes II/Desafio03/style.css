@@ -1,0 +1,156 @@
+@charset "UTF-8";
+
+/* Resetando margens e paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Cor de fundo da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ecf4fc;
+    color: #333;
+    padding: 20px;
+}
+
+/* Estilo do título */
+h1 {
+    text-align: center;
+    color: #005fa3;  /* Azul escuro */
+    margin-bottom: 20px;
+}
+
+/* Estilos do formulário */
+#formTelefone {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#formTelefone input {
+    width: 350px;
+    padding: 10px;
+    margin: 5px;
+    border: 2px solid #005fa3; /* Azul escuro */
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+#formTelefone button {
+    margin-top: 10px;
+    width: 260px;
+    padding: 10px;
+    background-color: #005fa3; /* Azul escuro */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+
+    opacity: 0.8;
+}
+
+#formTelefone button:hover {
+    opacity: 1;
+    background-color: #004080; /* Azul mais escuro */
+}
+
+/* Estilo da mensagem de sucesso/erro */
+#mensagem {
+    font-weight: bold;
+    text-align: center;
+    font-size: 16px;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 4px;
+    opacity: 0;
+    transition: opacity 0.5s;
+}
+
+/* Mensagem de erro */
+#mensagem.erro {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Mensagem de sucesso */
+#mensagem.sucesso {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+/* Estilos da lista de contatos */
+#listaContatos {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+/* Estilo de cada item na lista */
+#listaContatos li {
+    background-color: #ffffff;
+    padding: 15px;
+    margin: 10px 0;
+    border: 2px solid #005fa3; /* Azul escuro */
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    line-height: 2.5;
+   
+}
+
+/* Estilo do texto dentro do li */
+#listaContatos .spanTexto {
+    color: #333;
+    font-size: 16px;
+    
+}
+
+/* Estilo do botão de remover */
+.btn-remove {
+    background-color: #dc3545; /* Vermelho */
+    opacity: 0.8;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+.btn-remove:hover {
+    opacity: 1;
+    background-color: #c82333; /* Vermelho mais escuro */
+}
+
+
+
+@media (max-width: 768px) {
+   
+    #listaContatos li {
+        font-size: 14px;
+        flex-direction: column; 
+        align-items: center; 
+    }
+
+    .spanTexto{
+        text-align: center;
+    }
+
+    .btn-remove {
+        margin-top: 10px; 
+    }
+
+    #formTelefone input,
+    #formTelefone button {
+        width: 100%;
+        max-width: 300px; 
+    }
+}

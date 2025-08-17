@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+    
+}
+
+
+body{
+    background-color: #f4f4f4;
+    background-image: repeating-linear-gradient(0deg, #b0bec59f, #b0bec56b 1px, transparent 2px, transparent 22px);
+    padding: 10px;
+   
+}
+
+h1 {
+    font-family: "Fira Code", monospace;
+    font-size: 3em;
+    font-weight: 400;
+    margin-bottom: 40px;
+    text-align: center;
+    letter-spacing: 10px;
+    color: #000;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2), 0 0 25px rgba(91, 168, 193, 0.7); 
+}
+
+
+/*<deslocamento-x> <deslocamento-y> <desfoque> <cor>, */
+
+div.box {
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.308),
+                0 0 15px rgba(91, 168, 193, 0.651); /* Sombras com azul suave */
+    border-radius: 8px;
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+form{
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
+
+form input{
+   flex: 1;
+   padding: 5px;
+   border: 2px solid rgb(114, 114, 114);
+   border-radius: 10px;
+}
+
+form button{
+    flex: 0 1 150px;
+    border: none;
+    background-color:  #5ba8c1;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.100);
+  
+}
+
+form button:hover{
+    background-color: #2c6f8f;
+}
+
+button{
+    cursor: pointer;
+}
+
+button#ordenarTarefas{
+   min-width: 200px;
+   margin: 0px auto;
+
+    border: none;
+    background-color: #5ba8c1;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.100);
+    padding: 10px;
+}
+
+button#ordenarTarefas:hover{
+    background-color: #2c6f8f;
+}
+
+ul {
+    list-style-type: none;
+    padding: 10px;
+    background-color: #e3f2fd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+}
+
+/* Itens da lista */
+li {
+
+    font-family: 'Fira Code', monospace;
+    color: #444; /* Cinza escuro */
+    letter-spacing: 0.5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 5px;
+    margin: 5px 0;
+    padding: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s;
+    gap: 10px;
+}
+
+.tarefa-numero {
+    font-style: italic;
+    font-weight: bold;
+    color: #5a6378; /* Azul acinzentado */
+    margin-right: 5px;
+}
+
+
+/* Texto das tarefas */
+.tarefa-texto {
+    flex: 1;
+    font-size: 1rem;
+    color: #333;
+    margin-right: 10px;
+   
+    
+}
+
+
+/* Botões de concluir e remover */
+button.remover-btn, button.concluida-btn {
+    width: 35px;
+    height: 35px;
+    font-size: 1.2rem;
+    padding: 0;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+button.remover-btn {
+    background-color: #e57373; 
+    margin-left: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button.remover-btn:hover {
+    background-color: #fc0a0a;  
+}
+
+button.concluida-btn {
+    background-color: #81c784; 
+    transition: background-color 0.3s ease;
+    
+}
+
+button.concluida-btn:hover {
+    background-color: #388e3c; 
+}
+
+
+/* Estilo quando a tarefa for concluída */
+.concluida {
+    opacity: 0.5;
+    background-color: #6df178;
+    color: #388e3c;
+    position: relative;
+}
+
+.concluida::after {
+    content: "";
+    position: absolute;
+    top: 50%; /* Coloca a linha no meio do elemento */
+    left: 0;
+    width: 100%;
+    height: 2px; /* Espessura da linha */
+    background-color: #388e3c; /* Cor da linha */
+    transform: translateY(-50%); /* Ajuste fino para centralizar */
+}
+
+
+button#limparLista {
+    min-width: 200px;
+    margin: 0px auto;
+    border: none;
+    background-color: #e57373; /* Vermelho */
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.100);
+    padding: 10px;
+}
+
+button#limparLista:hover {
+    background-color: #fc0a0a; /* Vermelho mais forte */
+}
+
+
+
+
+/* Responsividade */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .box {
+        width: 90%;
+        padding: 15px;
+    }
+
+
+    li {
+        padding: 12px;
+    }
+
+    button.remover-btn, button.concluida-btn {
+        width: 30px;
+        height: 30px;
+    }
+}
